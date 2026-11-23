@@ -80,7 +80,7 @@ capital letter, which gives the widths the measurement uses:
 
 The dialogue text size is the second lever. The game ships 24, which suits
 English; at 24 the Russian text runs about 20 % longer than the English and
-spills out of the panels. 20 brings it back to the English footprint, and the
+spills out of the panels. 22 brings it back to the English footprint, and the
 setting is in the game's own options.
 
 ## Elevation & Depth
